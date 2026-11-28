@@ -99,7 +99,7 @@ build_mixxx() {
   update_branch $1
 
   # configure
-  cmake -S $mixxxdj_source_dir -B $mixxxdj_builds_dir/$1
+  cmake -S $mixxxdj_source_dir -B $mixxxdj_builds_dir/$1 -DCMAKE_BUILD_TYPE=Release -DDEBUG_ASSERTIONS_FATAL=OFF
 
   # compile
   cmake --build $mixxxdj_builds_dir/$1 --target mixxx --parallel `nproc`
