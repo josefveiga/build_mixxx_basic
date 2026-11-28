@@ -29,10 +29,10 @@ from main.
 - ``chmod +x build_mixx_basic.sh`` -  make it executable.
 - ``./build_mixx_basic.sh`` - to run the program.
 - The program automatically starts by:
-     - installing git for version control.
+     - installing git for version control (only if necessary).
      - creating a local repository by cloning the mixxxdj repository.
      - prepare the build environment by running the mixxxdj supplied build environment 
-     configuration script.
+     configuration script (if the "builds" directory wasn't created yet).
 - This initial configuration requires ``sudo`` because of:
     - git install
     - the mixxxdj buildenv configuration script 
