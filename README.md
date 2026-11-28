@@ -3,10 +3,14 @@
 **build_mixxx_basic.sh** is a small interactive bash program that hopes to help people try Mixxx's
 different versions without the need to install.
 
+Download Link:
+- [build_mixxx_basic.sh](https://raw.githubusercontent.com/josefveiga/build_mixxx_basic/main/build_mixxx_basic.sh)
+
+
 You can use this while having mixxx installed. This won't interfere with your instalation (but backup mixxx settings folder).
 
-You can use this program to launch mixxx, or alternatively just build it, so that you can latter launch mixxx directly using the executables
-that are inside the builds directory, example:
+You can also use this program to launch mixxx, or alternatively just build it, and then later launch mixxx directly using the executables that are inside the builds directory.
+Example:
  - [basedir]/builds/2.6/mixxx
 
 It basically provides a simple interface to navigate the mixxxdj official repository in github,
