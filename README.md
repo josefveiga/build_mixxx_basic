@@ -3,7 +3,7 @@
 **build_mixxx_basic.sh** is a small interactive bash program that hopes to help people try Mixxx's
 different versions without the need to install.
 
-Download Link (Save Link As...):
+Download Link (Right Click + Save Link As...):
 - [build_mixxx_basic.sh](https://raw.githubusercontent.com/josefveiga/build_mixxx_basic/main/build_mixxx_basic.sh)
 
 
